@@ -1,0 +1,65 @@
+hello os lab !!!!!!!
+Types of Operating Systems
+* Batch Operating System
+* Multiprogramming Operating System
+* Multitasking Operating System
+* Multiprocessing Operating System
+* Time-Sharing Operating System
+* Distributed Operating System
+* Network Operating System
+* Real-Time Operating System
+Examples of Operating Systems
+* Windows
+* Linux
+* macOS
+* Android
+* iOS
+* UNIX
+
+Advantages of OS
+* Easy interaction with computers.
+* Efficient resource utilization.
+* Supports multitasking.
+* Provides data security.
+* Manages hardware and software resources.
+
+Important for exams:
+An Operating System is called a Resource Manager because it manages CPU, memory, files and I/O devices efficiently.
+* It provides security and protection to the system.
+* It allocates resources to different processes.
+* It detects and handles system errors.
+Main Functions of Operating System
+* Process Management: Manages the execution of processes.
+* Memory Management: Allocates and deallocates memory.
+* File Management: Creates, stores, deletes and organizes files.
+* Device Management: Controls input and output devices.
+* Security Management: Protects data from unauthorized access.
+* CPU Scheduling: Allocates CPU time to different processes.
+* Error Detection: Identifies and handles system errors.
+* User Interface: Provides interaction between the user and computer.
+Types of Operating Systems
+* Batch Operating System
+* Multiprogramming Operating System
+* Multitasking Operating System
+* Multiprocessing Operating System
+* Time-Sharing Operating System
+* Distributed Operating System
+* Network Operating System
+* Real-Time Operating System
+Examples of Operating Systems
+* Windows
+* Linux
+* macOS
+* Android
+* iOS
+* UNIX
+
+Advantages of OS
+* Easy interaction with computers.
+* Efficient resource utilization.
+* Supports multitasking.
+* Provides data security.
+* Manages hardware and software resources.
+
+Important for exams:
+An Operating System is called a Resource Manager because it manages CPU, memory, files and I/O devices efficiently.
